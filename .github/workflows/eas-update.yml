@@ -1,4 +1,4 @@
-name: EAS Update (OTA)
+name: "CD · EAS OTA Update (Preview & Production)"
 
 # JS-only over-the-air updates. Pushes to main publish to the `preview`
 # channel; the `production` channel is published manually via workflow_dispatch

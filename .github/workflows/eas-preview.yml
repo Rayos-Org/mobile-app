@@ -1,4 +1,4 @@
-name: EAS Preview Build
+name: "CD · EAS Preview Build (PR & Main)"
 
 # Installable preview builds for every PR (QR code in the PR comment) and for
 # pushes to main. Requires the EXPO_TOKEN + EAS_PROJECT_ID secrets — the job

@@ -1,4 +1,4 @@
-name: EAS Release
+name: "CD · EAS Production Build & Store Submit"
 
 # Tagged release (v1.2.3) → production build → manual approval → store submission.
 # The "production-stores" environment must be created in repo settings with
@@ -60,8 +60,8 @@ jobs:
           EXPO_PUBLIC_RELAY_BACKEND_URL: https://rayos-relay-backend.onrender.com/api
           EXPO_PUBLIC_SOROBAN_RPC_URL: https://soroban-testnet.stellar.org
           EXPO_PUBLIC_STELLAR_NETWORK_PASSPHRASE: "Test SDF Network ; September 2015"
-          EXPO_PUBLIC_FACTORY_CONTRACT_ID: CCCAMWJOF7IYTVCU7SR6HFTNH5XRMDMWPYN464NY5BCKUPMUM64RZ5CH
-          EXPO_PUBLIC_POLICY_CONTRACT_ID: CCDM3O2SXX3E24MCWLRK5YBVQHJCA4OQKJFF6KWCK6FHZS65DGMT6DOY
+          EXPO_PUBLIC_FACTORY_CONTRACT_ID: CCO7K4BCHDU2U2VBTHA3WWICUAWWO76SNJMFSVFT2GDRWOZ2RRIMATH7
+          EXPO_PUBLIC_POLICY_CONTRACT_ID: CBF5XN5B6TZ4ZKWGOAZZMA3SZDE3BAY6Z35VZCMYG75XZ7DZ4XK36JYA
           EXPO_PUBLIC_WEBAUTHN_RP_ID: rayos-relay-backend.onrender.com
           EXPO_PUBLIC_HORIZON_URL: https://horizon-testnet.stellar.org
         run: pnpm typecheck && pnpm lint && pnpm test:ci
