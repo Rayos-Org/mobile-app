@@ -26,6 +26,9 @@
 **[🐛 Report Bug](https://github.com/Rayos-Org/mobile-app/issues/new?template=bug_report.yml)** &nbsp;·&nbsp;
 **[✨ Request Feature](https://github.com/Rayos-Org/mobile-app/issues/new?template=feature_request.yml)**
 
+> 🧊 **Release Status — Experimental / Alpha (Frozen)**  
+> `mobile-app` targets pre-`0.3.0` SDK/contract interfaces and is **frozen** while the core v2.1 release (`wallet-contracts`, `@rayos/wallet-sdk@0.3.0`, `relay-backend`, `web-dashboard`, and `demo-app`) completes Stellar Testnet verification. Upgrading `mobile-app` to `@rayos/wallet-sdk@0.3.0` and v2.1 `PolicyContract` parity is planned for a dedicated follow-up release.
+
 > 🚀 **Preview Build (ANDROID ONLY):** **[Download Android App (AAB)](https://expo.dev/artifacts/eas/epUg8f2NsQt8ZsZp6qQAYPvXfprmKaroE0j3IxPNq_0.aab)**
 > *Note: This build artifact is valid for 29 days from compilation. iOS preview builds are currently unsupported as they require a paid Apple Developer account.*
 
