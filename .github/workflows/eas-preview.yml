@@ -51,7 +51,7 @@ jobs:
         if: steps.gate.outputs.enabled == 'true'
         with:
           version: 11.17.0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: steps.gate.outputs.enabled == 'true'
         with:
           node-version: 24
