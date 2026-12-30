@@ -94,8 +94,8 @@ importers:
         specifier: ^57.0.21
         version: 57.0.21(1d70754570e73690cab2e7b6397a813b)
       expo-secure-store:
-        specifier: ^57.0.4
-        version: 57.0.4(expo@57.0.22)
+        specifier: ^58.0.4
+        version: 58.0.4(expo@57.0.22)
       expo-splash-screen:
         specifier: ^57.0.9
         version: 57.0.9(expo@57.0.22)(supports-color@8.1.1)(typescript@6.0.3)
@@ -2691,8 +2691,8 @@ packages:
       react-server-dom-webpack:
         optional: true
 
-  expo-secure-store@57.0.4:
-    resolution: {integrity: sha512-7zBA1RThURTXdP4w65kBzZNbcSsfArqVd+p+ETAnPRWXO8J296Qd0YaCVyRpJ0HSwlCnGdvOnqO+NgSreHsOhA==}
+  expo-secure-store@58.0.4:
+    resolution: {integrity: sha512-NOsccElIP6A/uVli0qLKgM4LJfvJgrz7fFgV72F1dAPgKnYDpiG5ppNK88k1MZxwb1DCDSKYKA+qMI4kxPPzMg==}
     peerDependencies:
       expo: '*'
 
@@ -8284,7 +8284,7 @@ snapshots:
       - react-native-worklets
       - supports-color
 
-  expo-secure-store@57.0.4(expo@57.0.22):
+  expo-secure-store@58.0.4(expo@57.0.22):
     dependencies:
       expo: 57.0.22(649a19126cc2f94a8e9b28cd77446f15)
 
