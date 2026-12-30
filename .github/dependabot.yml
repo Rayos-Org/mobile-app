@@ -1,10 +1,9 @@
-version: 2
+﻿version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
     open-pull-requests-limit: 4
     groups:
       expo-sdk:
@@ -20,6 +19,14 @@ updates:
           - "react-native*"
           - "@types/react"
       dependencies-minor-patch:
+        exclude-patterns:
+          - "expo"
+          - "expo-*"
+          - "jest-expo"
+          - "eslint-config-expo"
+          - "react"
+          - "react-*"
+          - "@types/react*"
         update-types:
           - "minor"
           - "patch"
@@ -32,6 +39,8 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "eslint-config-expo"
         update-types: ["version-update:semver-major"]
+      - dependency-name: "react-native*"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
     commit-message:
@@ -40,8 +49,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
     open-pull-requests-limit: 2
     groups:
       github-actions:
