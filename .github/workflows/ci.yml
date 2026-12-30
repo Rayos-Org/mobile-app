@@ -46,6 +46,9 @@ jobs:
       - name: Lint
         run: pnpm lint
 
+      - name: Security Audit (pnpm audit)
+        run: pnpm audit --audit-level critical
+
       - name: Format check
         run: pnpm format:check
 
